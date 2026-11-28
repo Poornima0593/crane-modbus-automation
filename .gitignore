@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Runtime log produced by Part B
+crane_log.csv
+
+.DS_Store
+Thumbs.db
